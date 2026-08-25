@@ -42,12 +42,14 @@ export const days = [
     date: '8/6（四）',
     hotel: '科莫 Hotel Cruise',
     desc: '抵米蘭馬爾彭薩機場，米蘭市區觀光、逛街購物（贈義式冰淇淋一份）',
+    steps: 14394,
   },
   {
     num: 3,
     date: '8/7（五）',
     hotel: '達沃斯五星飯店',
     desc: '蒂拉諾（搭乘伯連納景觀列車 約2.5hr）→ 聖莫里茲 → 達沃斯',
+    steps: 7529,
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLW_HtQsi1COw', title: '伯連納景觀列車．義大利到瑞士 播放清單' },
       { url: 'https://youtube.com/playlist?list=PLD2VBWTVT9hw', title: '聖莫里茲 播放清單' },
@@ -58,6 +60,7 @@ export const days = [
     date: '8/8（六）',
     hotel: 'Hotel Schweizerhof Saas Fee',
     desc: '庫爾（搭乘冰河國鐵列車 約3.5hr）→ 布里格 → 薩斯菲冰河村',
+    steps: 9234,
     flag: '★ 薩斯菲無火車站，於布里格(Brig)站下車轉遊覽車約1小時進村',
     meals: "🍽️ 晚餐：待確認，印象中在 Rudi's Schneebar 隔壁的 Hotel Restaurant Mistral（Gletscherstrasse 1, Saas-Fee），有吃到馬鈴薯料理、南瓜湯、牛排（餐點內容為回憶記錄，尚未逐項核實）",
   },
@@ -66,6 +69,7 @@ export const days = [
     date: '8/9（日）',
     hotel: 'Hotel Holiday Zermatt',
     desc: '薩斯菲尋訪土撥鼠 → 策馬特無煙山城（馬特洪峰登山齒軌火車／葛納葛特觀景台／利菲爾湖）',
+    steps: 26213,
     highlight: true,
     flag: '★ 策馬特禁汽車，需準備過夜包單獨攜帶',
     meals: '🍽️ 早餐：薩斯菲飯店內用（Hotel Schweizerhof Saas Fee，餐廳名稱待確認）／午餐：Vivanda（Unique Hotel Post附設義大利餐廳，策馬特）／晚餐：Theodors Stuba',
@@ -79,6 +83,7 @@ export const days = [
     date: '8/10（一）',
     hotel: 'Saint Gervais Hotel & Spa',
     desc: '策馬特看日出 → 霞慕尼（白朗峰．南針峰纜車．歐洲最高觀景台）',
+    steps: 15967,
     flag: '★ 南針峰纜車若天候關閉，改搭蒙特維冰河列車＋纜車，退票價差',
     meals: '🍽️ 早餐：La Calèche（Hotel Holiday附設餐廳，策馬特）／午餐：雪園餐廳（霞慕尼）',
     playlists: [
@@ -90,6 +95,7 @@ export const days = [
     date: '8/11（二）',
     hotel: 'Holiday Inn Bern-Westside',
     desc: '蒙特魯（搭乘黃金景觀列車 約2hr）→ 伯恩',
+    steps: 10252,
     meals: '🍽️ 午餐：拜倫咖啡館',
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLaiK0t4ns4z8', title: '蒙特勒西庸城堡．黃金景觀列車 播放清單' },
@@ -100,6 +106,7 @@ export const days = [
     date: '8/12（三）',
     hotel: 'Sunstar Hotel Grindelwald',
     desc: '格林德瓦（少女峰：艾格纜車快線／登山齒軌火車／冰宮）',
+    steps: 18445,
     meals: '🍽️ 晚餐：印特拉根 Bebbis Restaurant，瑞士火鍋（起司鍋、油炸鍋）、巧克力鍋',
     videos: [
       { embed: '82xyPKrg_ug', title: '少女峰纜車上升段', caption: '🎥 少女峰纜車上升段實況' },
@@ -116,6 +123,7 @@ export const days = [
     date: '8/13（四）',
     hotel: 'Best Western Plus Fuessen',
     desc: '盧森（卡貝爾橋／獅子紀念碑）→ 蘇黎世 → 菲森',
+    steps: 18928,
     today: true,
     videos: [
       { embed: 'kem2B3d1eYY', title: '蘇黎世利馬特河湖濱鴨子', caption: '🎥 蘇黎世利馬特河(Limmat)湖濱漫遊．鴨子' },
@@ -126,6 +134,7 @@ export const days = [
     date: '8/14（五）',
     hotel: 'Holiday Inn Munich City Centre',
     desc: '慕尼黑王宮參觀（專業中文導遊）、市區觀光與自由購物',
+    steps: 15857,
     meals: '🍽️ 午餐：大上海飯店（China Restaurant Shanghai，Sonnenstraße 3, 80331 München，位於斯塔胡斯Stachus附近），據稱是當地歷史最悠久的中餐館（此說法待進一步核實）',
   },
   {

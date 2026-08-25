@@ -69,6 +69,9 @@ export default function DaySlideshow() {
             <span className="day-hotel">{day.hotel}</span>
           </div>
           <div className="day-desc">{day.desc}</div>
+          {day.steps && (
+            <div className="meal-note">🚶 當日步數：約 {day.steps.toLocaleString()} 步</div>
+          )}
           {day.flag && <span className="day-flag">{day.flag}</span>}
           {day.meals && <div className="meal-note">{day.meals}</div>}
           {day.videos &&
