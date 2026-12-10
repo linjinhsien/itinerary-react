@@ -99,6 +99,7 @@ export const days = [
     meals: '🍽️ 午餐：拜倫咖啡館',
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLaiK0t4ns4z8', title: '蒙特勒西庸城堡．黃金景觀列車 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLKAUsB46MAIE', title: '伯恩 落日 播放清單' },
     ],
   },
   {
@@ -113,7 +114,6 @@ export const days = [
     ],
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLUWF0EnD__IY', title: '少女峰 雪景 及纜車 播放清單' },
-      { url: 'https://youtube.com/playlist?list=PLKAUsB46MAIE', title: '伯恩 落日 播放清單' },
     ],
     videosAfterPlaylist: [
       { embed: 'NU-SYUokKu0', title: '格林德瓦當晚慶典', caption: '🎉 當天晚上遇到的格林德瓦慶典' },
@@ -288,6 +288,7 @@ export const liveNotes = [
     html: '中午於拜倫咖啡館用餐後，前往蒙特勒(Montreux)日內瓦湖畔，參觀西庸城堡(Château de Chillon)並沿湖岸拍照，之後13:05前回車上、前往車站上車。<br>黃金景觀列車西段路線：蒙特勒(Montreux，日內瓦湖東岸度假城市) → 西維斯蒙(Zweisimmen)，13:43發車，15:56抵達終點。<br>車上設有洗手間與餐車服務。<br>路線特色：由湖濱一路爬升至高地牧場地形。',
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLaiK0t4ns4z8', title: '蒙特勒西庸城堡．黃金景觀列車 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLKAUsB46MAIE', title: '伯恩 落日 播放清單' },
     ],
   },
   {
@@ -303,6 +304,13 @@ export const liveNotes = [
       '瑞士Kambly老牌餅乾（甜鹹口味皆有）、傳統巧克力粉／巧克力醬、百年巧克力品牌（奶油餅乾／白巧克力口味）、瑞士蛋白糖霜甜點、玫瑰果醬等',
     ],
     htmlAfterList: '提醒：代購通常僅收現金（或回國後轉帳），一般商店消費滿CHF 300可退稅6%（代購訂單不適用退稅）。',
+  },
+  {
+    title: '8/13：盧森卡貝爾橋＋獅子紀念碑＋蘇黎世',
+    html: '參觀盧森卡貝爾橋與獅子紀念碑，之後前往蘇黎世。',
+    playlists: [
+      { url: 'https://youtube.com/playlist?list=PLa8FWJxS0bHI', title: '盧森 播放清單' },
+    ],
   },
   {
     title: '8/15：慕尼黑機場跑道事故延誤實記',
