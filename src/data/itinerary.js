@@ -99,7 +99,6 @@ export const days = [
     meals: '🍽️ 午餐：拜倫咖啡館',
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLaiK0t4ns4z8', title: '蒙特勒西庸城堡．黃金景觀列車 播放清單' },
-      { url: 'https://youtube.com/playlist?list=PLKAUsB46MAIE', title: '伯恩 落日 播放清單' },
     ],
   },
   {
@@ -114,6 +113,7 @@ export const days = [
     ],
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLUWF0EnD__IY', title: '少女峰 雪景 及纜車 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLKAUsB46MAIE', title: '伯恩 落日 播放清單' },
     ],
     videosAfterPlaylist: [
       { embed: 'NU-SYUokKu0', title: '格林德瓦當晚慶典', caption: '🎉 當天晚上遇到的格林德瓦慶典' },
