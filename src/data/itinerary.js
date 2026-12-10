@@ -99,6 +99,7 @@ export const days = [
     meals: '🍽️ 午餐：拜倫咖啡館',
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLaiK0t4ns4z8', title: '蒙特勒西庸城堡．黃金景觀列車 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLKAUsB46MAIE', title: '伯恩 落日 播放清單' },
     ],
   },
   {
@@ -127,6 +128,9 @@ export const days = [
     today: true,
     videos: [
       { embed: 'kem2B3d1eYY', title: '蘇黎世利馬特河湖濱鴨子', caption: '🎥 蘇黎世利馬特河(Limmat)湖濱漫遊．鴨子' },
+    ],
+    playlists: [
+      { url: 'https://youtube.com/playlist?list=PLa8FWJxS0bHI', title: '盧森 播放清單' },
     ],
   },
   {
