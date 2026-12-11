@@ -77,6 +77,9 @@ export const days = [
       { url: 'https://youtube.com/playlist?list=PLXL1HrdNdjB0', title: '薩斯菲冰河村土撥鼠 播放清單' },
       { url: 'https://youtube.com/playlist?list=PLAyp6YYpc4gM', title: '策馬特 馬特洪峰 登山 觀景台 日出 播放清單' },
     ],
+    videosAfterPlaylist: [
+      { embed: 'VZcR9fPCoOo', title: '利菲爾湖 Riffelsee 湖面倒影', caption: '🎥 利菲爾湖 Riffelsee．馬特洪峰倒影' },
+    ],
   },
   {
     num: 6,
@@ -86,6 +89,10 @@ export const days = [
     steps: 15967,
     flag: '★ 南針峰纜車若天候關閉，改搭蒙特維冰河列車＋纜車，退票價差',
     meals: '🍽️ 早餐：La Calèche（Hotel Holiday附設餐廳，策馬特）／午餐：雪園餐廳（霞慕尼）',
+    videos: [
+      { embed: 'sJGvdw3STV4', title: '馬特洪峰暗夜到黎明', caption: '🎥 馬特洪峰暗夜到黎明．觀景台日出實拍' },
+      { embed: 'fw7msAm7fzo', title: '馬特洪峰金頂日出縮時', caption: '🎥 馬特洪峰金頂日出．17 倍縮時' },
+    ],
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLeuyuxBrCVLM', title: '白朗峰 夏慕尼 含纜車 觀景台 播放清單' },
     ],
@@ -100,6 +107,10 @@ export const days = [
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLaiK0t4ns4z8', title: '蒙特勒西庸城堡．黃金景觀列車 播放清單' },
       { url: 'https://youtube.com/playlist?list=PLKAUsB46MAIE', title: '伯恩 落日 播放清單' },
+    ],
+    videosAfterPlaylist: [
+      { embed: 'w0EQ6WWndmg', title: '伯恩落日．街景', caption: '🎥 伯恩落日．街景' },
+      { embed: 'LGMT_NpTwZk', title: '伯恩落日．觀景台', caption: '🎥 伯恩落日．觀景台' },
     ],
   },
   {
