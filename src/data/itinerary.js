@@ -53,6 +53,12 @@ export const days = [
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLW_HtQsi1COw', title: '伯連納景觀列車．義大利到瑞士 播放清單' },
       { url: 'https://youtube.com/playlist?list=PLD2VBWTVT9hw', title: '聖莫里茲 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLcxXvHdliwCU', title: '伯連納景觀列車 Bernina Express 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLNZNA6NLVPKA', title: '達沃斯 Davos 瑞士 播放清單' },
+    ],
+    videosAfterPlaylist: [
+      { embed: 'LFFjoshdAfc', title: '達沃斯 Davos 直式', caption: '🎥 達沃斯 Davos．飯店早餐林間晨光' },
+      { embed: 'ABKWBBL9TW8', title: '達沃斯 Davos 橫式', caption: '🎥 達沃斯 Davos 16:9 橫式版' },
     ],
   },
   {
@@ -63,6 +69,14 @@ export const days = [
     steps: 9234,
     flag: '★ 薩斯菲無火車站，於布里格(Brig)站下車轉遊覽車約1小時進村',
     meals: "🍽️ 晚餐：待確認，印象中在 Rudi's Schneebar 隔壁的 Hotel Restaurant Mistral（Gletscherstrasse 1, Saas-Fee），有吃到馬鈴薯料理、南瓜湯、牛排（餐點內容為回憶記錄，尚未逐項核實）",
+    playlists: [
+      { url: 'https://youtube.com/playlist?list=PLNZNA6NLVPKA', title: '達沃斯 Davos 瑞士 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLXL1HrdNdjB0', title: '薩斯菲 Saas-Fee 播放清單' },
+    ],
+    videosAfterPlaylist: [
+      { embed: 'nHSS5jw9u7g', title: '庫爾雕像解謎', caption: '🎥 猜猜這是哪座城市？庫爾雕像解謎' },
+      { embed: 'xTBJX6_9ZcY', title: '達沃斯公園雕像', caption: '🎥 達沃斯公園雕像．呼吸者與療養先驅' },
+    ],
   },
   {
     num: 5,
@@ -95,6 +109,10 @@ export const days = [
     ],
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLeuyuxBrCVLM', title: '白朗峰 夏慕尼 含纜車 觀景台 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLaV1ZFkrFHCc', title: 'Chamonix 夏慕尼 播放清單' },
+    ],
+    videosAfterPlaylist: [
+      { embed: 'lWOcvmV_GvE', title: '夏慕尼銅像的故事', caption: '🎥 夏慕尼銅像．醫生帕卡爾 1786 首登白朗峰' },
     ],
   },
   {
@@ -127,6 +145,7 @@ export const days = [
       { url: 'https://youtube.com/playlist?list=PLUWF0EnD__IY', title: '少女峰 雪景 及纜車 播放清單' },
     ],
     videosAfterPlaylist: [
+      { embed: 'rAWnqRD7yqc', title: '少女峰冰宮', caption: '🎥 少女峰冰宮．歐洲之巔鼠奎利馬年大吉' },
       { embed: 'NU-SYUokKu0', title: '格林德瓦當晚慶典', caption: '🎉 當天晚上遇到的格林德瓦慶典' },
     ],
   },
@@ -142,6 +161,7 @@ export const days = [
     ],
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLa8FWJxS0bHI', title: '盧森 播放清單' },
+      { url: 'https://youtube.com/playlist?list=PLRAzaaClDvRg', title: 'Zurich 蘇黎世 播放清單' },
     ],
   },
   {
@@ -151,6 +171,9 @@ export const days = [
     desc: '慕尼黑王宮參觀（專業中文導遊）、市區觀光與自由購物',
     steps: 15857,
     meals: '🍽️ 午餐：大上海飯店（China Restaurant Shanghai，Sonnenstraße 3, 80331 München，位於斯塔胡斯Stachus附近），據稱是當地歷史最悠久的中餐館（此說法待進一步核實）',
+    playlists: [
+      { url: 'https://youtube.com/playlist?list=PLZT96MRzvszo', title: 'Munich 慕尼黑 播放清單' },
+    ],
   },
   {
     num: 11,
@@ -163,7 +186,13 @@ export const days = [
     num: 12,
     date: '8/16（日）',
     hotel: '返抵國門',
-    desc: '香港 → 桃園機場',
+    desc: '香港 → 桃園機場（台灣延伸：金山獅頭山燭臺雙嶼）',
+    playlists: [
+      { url: 'https://youtube.com/playlist?list=PLBrqUMz9pc9A', title: '金山 北海岸 獅頭山 燭臺雙嶼 播放清單（台灣）' },
+    ],
+    videosAfterPlaylist: [
+      { embed: 'cexvJVOQ4gA', title: '金山獅頭山燭臺雙嶼', caption: '🎥 金山獅頭山 燭臺雙嶼．北海岸（台灣）' },
+    ],
   },
 ]
 
