@@ -186,9 +186,10 @@ export const days = [
     num: 12,
     date: '8/16（日）',
     hotel: '返抵國門',
-    desc: '香港 → 桃園機場（台灣延伸：金山獅頭山燭臺雙嶼、台北101）',
+    desc: '香港 → 桃園機場（台灣延伸：金山獅頭山燭臺雙嶼、台2線北海岸、台北101）',
     playlists: [
       { url: 'https://youtube.com/playlist?list=PLBrqUMz9pc9A', title: '金山 北海岸 獅頭山 燭臺雙嶼 播放清單（台灣）' },
+      { url: 'https://youtube.com/playlist?list=PLNR-kR_XuN34', title: '台2線 金山、野柳、駱駝峰 播放清單（台灣）' },
       { url: 'https://youtube.com/playlist?list=PLfDRR_rIRZtY', title: '台北101 #Taipei101 播放清單（台灣）' },
     ],
     videosAfterPlaylist: [
